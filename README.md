@@ -20,4 +20,4 @@ A curated list of awesome and useful resources for everything embroidery.
 ## Cross Stitch Calculators
 
 - [Cross Stitch Fabric Size Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-fabric-size-calculator/) - Free browser tool that turns a pattern's stitch count, Aida or evenweave count and margin into the fabric size to buy, in inches and centimetres.
-- [Cross Stitch Floss Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - Estimates how many skeins of each colour a pattern needs from its stitch count and fabric count.
+- [Cross Stitch Floss Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - Estimates how many skeins of each colour a pattern needs from its stitch count, fabric count and number of strands.
